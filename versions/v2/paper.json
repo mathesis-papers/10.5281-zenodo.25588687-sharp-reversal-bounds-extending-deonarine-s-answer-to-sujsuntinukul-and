@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 63815,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "91f13e5fdb8b4967e6ac0b614ae5d3f4e33707e66875c3221c92795b758872ab",
+      "sha256": "91f13e5fdb8b4967e6ac0b614ae5d3f4e33707e66875c3221c92795b758872ab"
+    },
+    "source": {
+      "bytes": 4566,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "b93e869f42571a797de73731abcc8704e05dfcfad810177e29bdc8aa80af093a",
+      "sha256": "b93e869f42571a797de73731abcc8704e05dfcfad810177e29bdc8aa80af093a"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Deonarine’s negative answer (2026, Theorem 8.4, p. 27) to Sujsuntinukul and Chesneau’s question (iii) on nesting of Damascus violation sets (arXiv:2601.00916v4, §5, p. 19) by determining the sharp size of a reversal in four variables. When the sum changes from positive to negative in one step, the two absolute values multiplied by the exponent have a triangle of possible limits. A single coordinate approaching one supplies the largest drop.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "a474aa717d280dccb1781aed704aa472c8872084",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/a474aa717d280dccb1781aed704aa472c8872084/D5/S3/Analytic/DamascusViolationSetNesting.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 63815,
+      "sha256": "91f13e5fdb8b4967e6ac0b614ae5d3f4e33707e66875c3221c92795b758872ab",
+      "url": "/api/v1/collected-papers/damascus-violation-set-nesting/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T04:41:06.151624607Z",
+    "record": "damascus-violation-set-nesting",
+    "repository_name": "10.5281-zenodo.25588687-sharp-reversal-bounds-extending-deonarine-s-answer-to-sujsuntinukul-and",
+    "source": {
+      "bytes": 4566,
+      "sha256": "b93e869f42571a797de73731abcc8704e05dfcfad810177e29bdc8aa80af093a",
+      "url": "/api/v1/collected-papers/damascus-violation-set-nesting/files/source?version=2"
+    },
+    "title": "Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T04:41:06.151624607Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "damascus-violation-set-nesting"
+  }
+}

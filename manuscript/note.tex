@@ -1,0 +1,215 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Damascus violation sets; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp reversal bounds extending Deonarine's answer to
+Sujsuntinukul and Chesneau's Damascus nesting question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Deonarine's negative answer (2026, \cite[Theorem~8.4, p.~27]{D2})
+to Sujsuntinukul and Chesneau's question (iii) on nesting of Damascus
+violation sets \cite[arXiv:2601.00916v4, \S5, p.~19]{SC} by determining
+the sharp size of a reversal in four variables.
+When the sum changes from positive to negative in one step, the two
+absolute values multiplied by the exponent have a triangle of possible
+limits. A single coordinate approaching one supplies the largest drop.
+\end{abstract}
+
+\section{The nesting question}
+
+For positive integers $m,n$, Sujsuntinukul and Chesneau
+\cite[eq.~(1), p.~2, and \S5, p.~13]{SC} consider
+\[
+ H_m=\{x\in(0,\infty)^m:\textstyle\prod_j x_j=1\},\quad
+ f_n(t)=\frac{t^n-1}{1+t^{n+1}}\quad(t>0),\quad
+ S_n^m(x)=\sum_{j=1}^m f_n(x_j).
+\]
+A point of $I_n^m=\{x\in H_m:S_n^m(x)>0\}$ violates the inequality.
+For arbitrary $m$ the authors ask \cite[\S5, p.~19]{SC},
+``Can one prove or disprove that $I_n^m$ \dots\ (iii) forms an increasing
+family in $n$?'' Deonarine \cite[Theorems~8.1 and 8.4, pp.~23--24, 27]{D2}
+answered no. Nesting at every step holds exactly for $m\le3$.
+In every dimension $m\ge4$ it fails at each step starting at $n\ge7$.
+
+Write $S_n=S_n^4$. Deonarine's example \cite[Theorem~8.4, p.~27]{D2}
+is $w=(5/3,5/3,3/8,24/25)$. Its product is one. The following strict
+bounds follow by multiplying by $a^{n+1}+b^{n+1}$ and using
+$f_n(a/b)=b(a^n-b^n)/(a^{n+1}+b^{n+1})$ for positive integers $a,b$.
+\[
+\begin{array}{c@{\quad}rrrr}
+\toprule
+ n&10^4 f_n(5/3)&10^4 f_n(3/8)&10^4 f_n(24/25)&10^4 S_n(w)\\
+\midrule
+8 & >5840 & >-9995 & >-1647 & >38\\
+9 & <5904 & <-9997 & <-1846 & <-35\\
+\bottomrule
+\end{array}
+\]
+The first summand occurs twice. Appending ones leaves the product and
+both sums unchanged, as in \cite[Theorem~8.4]{D2}. Dannan and Sitnik
+\cite[p.~1, after (2)]{DS} used the same device at the fixed exponent 2.
+
+For a family with one coordinate tending to one, Deonarine
+\cite[Corollary~8.9, pp.~30--31]{D2} obtained the limiting pair
+$(3L/7,3L/49)$ for $(nS_n,-nS_{n+1})$, where $L=\log(4/3)$.
+How large can the two margins be simultaneously?
+
+\newpage
+\section{The limiting triangle}
+
+\begin{theorem}\label{main}
+For positive integers $n$ and positive quadruples $x$ of product one, put
+$S_n(x)=\sum_{j=1}^4(x_j^n-1)/(1+x_j^{n+1})$.
+Along strict reversals $S_n(x)>0>S_{n+1}(x)$, the possible limits of
+$(nS_n(x),-nS_{n+1}(x))$ as $n\to\infty$, allowing $x$ to vary, are exactly
+\[
+ \{(u,v):u,v\ge0,\ u+v\le C\},\qquad
+ C=\frac{z_*}{2\cosh^2(z_*/2)},\qquad z_*>0,\quad z_*\tanh(z_*/2)=1 .
+\]
+Each point is attainable along all sufficiently large integers.
+\end{theorem}
+
+\begin{proof}
+For $z\ge0$ write $h(z)=\tanh(z/2)$ and $d(z)=zh'(z)$.
+Then $d'(z)=h'(z)(1-zh(z))$. Since $zh(z)$ increases strictly from zero
+to infinity, $d$ has unique maximum $C=d(z_*)$.
+
+\paragraph{One coordinate.}
+Set $\Delta_n(t)=n(f_{n+1}(t)-f_n(t))$. Subtraction gives
+\[
+ \Delta_n(t)=\frac{nt^n(t^2-1)}{(1+t^{n+1})(1+t^{n+2})}.
+\]
+For $t=e^{y/n}$ with $y$ tending to a finite real $s$, we have
+\[
+ f_n(t)\longrightarrow \tanh(s/2),\qquad
+ \Delta_n(t)\longrightarrow \frac{2se^s}{(1+e^s)^2}
+ =\operatorname{sgn}(s)d(|s|).
+\]
+Also $|\Delta_n(t)|\le 2|y|e^{-|y|}$. Indeed, for $t\le1$ use
+$1-t^2\le2|\log t|$, and for $t\ge1$ bound the denominator below by
+$t^{2n+3}$ and use $1-t^{-2}\le2\log t$.
+Thus a coordinate with $|y|\to\infty$ contributes zero to the scaled change.
+
+\paragraph{The upper bound.}
+By Deonarine's one-above obstruction and one-below persistence
+\cite[Theorems~3.4--3.5, p.~6]{D2}, a reversal requires two coordinates
+above one and two below. Indeed, deleting unit coordinates preserves both
+sums, and dimensions at most three admit no reversal.
+After permutation the four scaled logarithms $n\log x_j$ are
+$p,q,-r,-s$ with $p\ge q>0$, $r\ge s>0$ and $p+q=r+s$.
+Along any sequence of reversals take a subsequence on which all four
+magnitudes converge in $[0,\infty]$.
+
+If $r\to\infty$, only $s$ can contribute a positive amount to the
+limiting drop $n(S_n-S_{n+1})$ since the two positive logarithms
+contribute nonpositively. The drop is therefore at most $C$ in the limit.
+Otherwise all four magnitudes have finite limits, denoted by the same
+letters. Both sums have the same limit since their difference is $O(1/n)$.
+Their opposite signs force this limit to vanish. Hence
+\[
+ h(p)+h(q)=h(r)+h(s),\qquad p+q=r+s=T.
+\]
+For $T>0$, $h(t)+h(T-t)$ increases strictly on $[0,T/2]$ since $h'$
+decreases strictly on $[0,\infty)$. Thus $q=s$ and $p=r$, also true
+for $T=0$. The scaled changes cancel in pairs. This proves the upper bound.
+
+\newpage
+\paragraph{Attaining the bound and splitting the drop.}
+Fix $u,v>0$ with $u+v\le C$. Choose $z\in(0,z_*]$ with $d(z)=u+v$,
+using continuity and $d(0)=0$. Varying the repeated coordinate in
+Deonarine's construction \cite[Lemma~8.3, p.~25]{D2}, put
+\[
+ c_n=e^{-z/n},\qquad X_n(a)=(a,a,1/(a^2c_n),c_n),\qquad a>1 .
+\]
+For fixed $a$, $S_n(X_n(a))\to 2/a-1-h(z)$. This limit changes sign
+at $a_0=2/(1+h(z))>1$. Choose fixed endpoints $1<A<a_0<B$.
+For all large $n$, the sums at $A$ and $B$ bracket $u/n$.
+Continuity gives $a_n\in[A,B]$ with $S_n(X_n(a_n))=u/n$.
+The first three coordinates stay uniformly away from one, so their
+scaled changes tend to zero. The last contributes $-d(z)$. Thus
+$-nS_{n+1}(X_n(a_n))\to d(z)-u=v>0$, giving strict reversals.
+
+For a point on either axis take positive pairs in the triangle converging
+to it. For the $k$th pair choose strictly increasing integers $N_k$
+so that its construction gives strict reversals within $1/k$ of that
+pair in scaled margins for every $n\ge N_k$. Use it for
+$N_k\le n<N_{k+1}$. This also covers the origin.
+\end{proof}
+
+\begin{corollary}
+For integer $n\ge7$, let $M_n$ be the supremum of
+$\min(S_n(x),-S_{n+1}(x))$ over positive quadruples of product one,
+where $S_j(x)=\sum_{i=1}^4(x_i^j-1)/(1+x_i^{j+1})$.
+Then $nM_n\to z_*/(4\cosh^2(z_*/2))$, where $z_*>0$ solves
+$z_*\tanh(z_*/2)=1$.
+\end{corollary}
+\begin{proof}
+The pair $(C/2,C/2)$ gives the lower limit bound. Any subsequence
+exceeding this bound by a fixed amount would give strict reversals
+with both scaled margins above $C/2$ by a fixed amount. They are bounded
+by the sum of four bounded $|\Delta_n|$ terms, so a subsequence would
+converge outside the triangle.
+\end{proof}
+
+\paragraph{Triples.}
+Deonarine \cite[Theorem~1, p.~2]{D1} proved Conjecture~5.5
+\cite[p.~18]{SC} by comparing the summand multipliers.
+This gives strict inclusion for $n\ge3$. Indeed, for
+$F_n(t)=S_n^3(t,t,t^{-2})$, $F_3(3/2)=-62453/661249$ and
+$F_4(3/2)=217/254155$. Thus $F_n(3/2)>0$ for $n\ge4$.
+Since $F_n(t)\to-1$ at infinity, there is then a zero $t>3/2$.
+At that zero each positive term has a strictly larger multiplier
+$f_{n+1}(t)/f_n(t)$ than the negative term, whose multiplier is
+$f_{n+1}(t^2)/f_n(t^2)$ by reciprocity \cite[Lemmas~2, 4--5, pp.~3--5]{D1}.
+Hence $F_{n+1}(t)>0$. See also \cite[Theorem~5.6, pp.~15--16]{D2}.
+
+\paragraph{Formal scope.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/a474aa717d280dccb1781aed704aa472c8872084/D5/S3/Analytic/DamascusViolationSetNesting.lean}{\texttt{DamascusViolationSetNesting.result}}
+disproves universal inclusion using $w$ at $n=8$, with
+\href{https://github.com/the-omega-institute/trureturing/blob/a474aa717d280dccb1781aed704aa472c8872084/D5/S3/Analytic/DamascusViolationSetBoundedness.lean}{\texttt{term}, \texttt{H} and \texttt{I}}
+defining $f_n$, $H_m$ and $I_n^m$.
+The table gives rational bounds. The limiting triangle, its corollary and the strictness deduction have written proofs.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{DS} F. M. Dannan and S. M. Sitnik,
+\emph{The Damascus Inequality}, \href{https://arxiv.org/pdf/1609.00902v1}{arXiv:1609.00902v1} (2016).
+\bibitem{D1} B. Deonarine,
+\href{https://brandondeonarine.com/papers/nested-violation-sets.pdf}{\emph{Nested Violation Sets for the Generalized Damascus Inequality}}, 10 August 2026.
+\bibitem{D2} B. Deonarine,
+\href{https://brandondeonarine.com/papers/damascus-phase-transitions-v6.9.pdf}{\emph{Geometry, Escape, and Phase Transitions in Violation Sets for the Generalized Damascus Inequality}}, website edition v6.9, 20 August 2026.
+\bibitem{SC} C. Sujsuntinukul and C. Chesneau,
+\emph{Variants of the Damascus inequality},
+Ramanujan J. \textbf{69} (2026), article 68.
+\href{https://doi.org/10.1007/s11139-026-01345-1}{doi:10.1007/s11139-026-01345-1}.
+Page references follow \href{https://arxiv.org/pdf/2601.00916v4}{arXiv:2601.00916v4}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+
+
+
