@@ -5,13 +5,15 @@
 We extend Deonarine’s negative answer (2026, Theorem 8.4, p. 27) to Sujsuntinukul and Chesneau’s question (iii) on nesting of Damascus violation sets (arXiv:2601.00916v4, §5, p. 19) by determining the sharp size of a reversal in four variables. When the sum changes from positive to negative in one step, the two absolute values multiplied by the exponent have a triangle of possible limits. A single coordinate approaching one supplies the largest drop.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25588688](https://doi.org/10.5281/zenodo.25588688)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25588687](https://doi.org/10.5281/zenodo.25588687)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [damascus-violation-set-nesting](https://mathesis-omega-research.apps.chrono-ai.fun/papers/damascus-violation-set-nesting?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/damascus-violation-set-nesting?version=2
+Haobo Ma, Wenlin Zhang (2026). Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question. Mathesis, version 2. https://doi.org/10.5281/zenodo.25588688
 
 ## Statement progress
 
